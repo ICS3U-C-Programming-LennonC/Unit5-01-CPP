@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Kaylee R All rights reserved.
+// Copyright (c) 2026 Lennon C All rights reserved.
 // Created by: Lennon Cehajic
 // Date: December 1st, 2026
 // This program calculates the temperature in fahrenheit
